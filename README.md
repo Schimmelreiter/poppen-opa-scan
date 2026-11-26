@@ -1,5 +1,7 @@
 # poppen-opa-scan
 
+> **Umgezogen:** Dieses Skript liegt jetzt im Repo [swinger-companion](https://github.com/Schimmelreiter/swinger-companion) (`userscripts/poppen/`). Installierte Skripte wechseln mit Version 2.44 automatisch dorthin. Dieses Repo wird archiviert.
+
 Implementiert einen Schutz vor sabbernden alten Opas auf poppen.de.
 
 Ein Tampermonkey-Userscript für [poppen.de](https://www.poppen.de). Es findet Mitglieder, die nach einstellbaren Regeln zu alt sind (bzw. Paare mit großem Altersunterschied), und setzt sie mit einer Notiz auf die Blockierliste von poppen.de – bei Interaktionen (Likes, Sticker, Nachrichten), Profilbesuchern, in Gruppen und in der Mitgliedersuche. Dazu kommen eine private Fickliste, Figur-Badges in der Suche, eine Whitelist für Mitglieder verwalteter Gruppen und die Prüfung von Gruppen-Beitrittsanfragen.
